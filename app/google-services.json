@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "629877752069",
+    "project_id": "proto-mobile-b5779",
+    "storage_bucket": "proto-mobile-b5779.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:629877752069:android:a78880d5df03e6281ef76c",
+        "android_client_info": {
+          "package_name": "com.example.firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEQqewbCKSEuoSUq-Vkc4dWTwReMhMyJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
